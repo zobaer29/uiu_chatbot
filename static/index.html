@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UIU AI Assistant</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="chat-container">
+        <header class="chat-header">
+            <div class="logo">
+                <i class="fa-solid fa-graduation-cap"></i>
+            </div>
+            <div>
+                <h1>UIU Assistant</h1>
+                <p>Spring 2026 Admissions</p>
+            </div>
+            <div class="voice-toggle" id="voiceToggle" title="Toggle Voice Output">
+                <i class="fa-solid fa-volume-high"></i>
+            </div>
+        </header>
+
+        <div class="chat-box" id="chatBox">
+            <div class="message bot-message">
+                <div class="avatar"><i class="fa-solid fa-robot"></i></div>
+                <div class="bubble">Hello! I'm your UIU Admission Assistant. Ask about: application, fee, eligibility, programs, deadline, result, contact.</div>
+            </div>
+        </div>
+
+        <div class="chat-input-container">
+            <button class="mic-button" id="micButton" title="Voice Input">
+                <i class="fa-solid fa-microphone"></i>
+            </button>
+            <input type="text" id="userInput" placeholder="Ask about Spring 2026 admissions..." autocomplete="off">
+            <button class="send-button" id="sendButton">
+                <i class="fa-solid fa-paper-plane"></i>
+            </button>
+        </div>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
